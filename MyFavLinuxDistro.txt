@@ -1,7 +1,10 @@
 WildOs
 LordOS
 Lingmo OS
+Luna OS
+
 
 Mint OS
 Ubuntu
 Kali
+Parrot
